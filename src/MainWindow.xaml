@@ -1,0 +1,53 @@
+<Window x:Class="Dorost.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="درست‌نویس" Width="780" Height="600" MinWidth="680" MinHeight="480" WindowStartupLocation="CenterScreen" Background="{StaticResource Bg}" Foreground="{StaticResource Text}"
+        FontFamily="{StaticResource Font}" FontSize="14" FlowDirection="RightToLeft" UseLayoutRounding="True" Icon="pack://application:,,,/Dorost;component/logo.png">
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="190"/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <Border Background="#161A22" Padding="14,20">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="6,0,0,22">
+          <Image Source="pack://application:,,,/Dorost;component/logo.png" Width="34" Height="34" FlowDirection="LeftToRight" RenderOptions.BitmapScalingMode="HighQuality"/>
+          <TextBlock Text="درست‌نویس" FontSize="18" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+        </StackPanel>
+        <TextBlock x:Name="Total" DockPanel.Dock="Bottom" Foreground="{StaticResource Mute}" FontSize="12" Margin="8,0" TextWrapping="Wrap"/>
+        <StackPanel>
+          <RadioButton x:Name="TabHome" Style="{StaticResource Tab}" Content="شروع" IsChecked="True" Checked="Show"/>
+          <RadioButton x:Name="TabOptions" Style="{StaticResource Tab}" Content="تنظیمات" Checked="Show"/>
+          <RadioButton x:Name="TabFixes" Style="{StaticResource Tab}" Content="اصلاح‌های اخیر" Checked="Show"/>
+          <RadioButton x:Name="TabClips" Style="{StaticResource Tab}" Content="کلیپ‌بورد" Checked="Show"/>
+          <RadioButton x:Name="TabWords" Style="{StaticResource Tab}" Content="کلمه‌های من" Checked="Show"/>
+        </StackPanel>
+      </DockPanel>
+    </Border>
+    <Grid Grid.Column="1" Margin="26,24,22,20">
+      <DockPanel x:Name="PageHome">
+        <StackPanel DockPanel.Dock="Top">
+          <TextBlock Text="هر جا نوشتی، همون‌جا درستش کن" FontSize="21" FontWeight="Bold"/>
+          <TextBlock x:Name="HowTo" Foreground="{StaticResource Mute}" Margin="0,8,0,16" TextWrapping="Wrap" LineHeight="24"/>
+          <TextBlock Text="امتحانش کن" FontWeight="Bold" Margin="0,0,0,8"/>
+        </StackPanel>
+        <Grid>
+          <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+          <TextBox x:Name="Try" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" TextChanged="TryChanged" FontSize="15"/>
+          <TextBlock x:Name="TryInfo" Grid.Row="1" Foreground="{StaticResource Accent}" Margin="4,8"/>
+          <TextBox x:Name="TryOut" Grid.Row="2" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" FontSize="15" Background="{StaticResource Card}"/>
+        </Grid>
+      </DockPanel>
+      <ScrollViewer x:Name="PageOptions" VerticalScrollBarVisibility="Auto" Visibility="Collapsed"><StackPanel x:Name="Options" Margin="0,0,12,0"/></ScrollViewer>
+      <DockPanel x:Name="PageFixes" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="تا وقتی برنامه بازه نگه داشته می‌شن و جایی ذخیره نمی‌شن. برای کپی متن اصلی روی دکمه بزن." Foreground="{StaticResource Mute}" TextWrapping="Wrap" Margin="0,0,0,12"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel x:Name="FixList" Margin="0,0,12,0"/></ScrollViewer>
+      </DockPanel>
+      <DockPanel x:Name="PageClips" Visibility="Collapsed">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,12,12"><Button x:Name="ClearClips" DockPanel.Dock="Left" Content="پاک کردن همه" Click="ClipsClear" VerticalAlignment="Top"/>
+          <TextBlock Text="آخرین متن‌هایی که کپی کردی. روی هرکدوم بزنی دوباره کپی می‌شه. فقط توی حافظه‌ست." Foreground="{StaticResource Mute}" TextWrapping="Wrap" Margin="0,0,12,0"/></DockPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel x:Name="ClipList" Margin="0,0,12,0"/></ScrollViewer>
+      </DockPanel>
+      <DockPanel x:Name="PageWords" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="به این کلمه‌ها دست نمی‌زنم. وقتی توی پاپ‌آپ یه اصلاح رو برگردونی، خودش اینجا اضافه می‌شه." Foreground="{StaticResource Mute}" TextWrapping="Wrap"/>
+        <DockPanel DockPanel.Dock="Top" Margin="0,12"><Button DockPanel.Dock="Right" Content="اضافه کن" Click="WordAdd" Margin="0,0,8,0"/><TextBox x:Name="NewWord" KeyDown="WordKey"/></DockPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"><WrapPanel x:Name="WordList"/></ScrollViewer>
+      </DockPanel>
+    </Grid>
+  </Grid>
+</Window>

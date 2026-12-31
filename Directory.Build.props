@@ -1,0 +1,7 @@
+<Project>
+  <!-- build folders live outside the source tree when DOROST_OBJ is set -->
+  <PropertyGroup Condition="'$(DOROST_OBJ)' != ''">
+    <BaseIntermediateOutputPath>$(DOROST_OBJ)\$(MSBuildProjectName)\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(DOROST_OBJ)\$(MSBuildProjectName)\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>

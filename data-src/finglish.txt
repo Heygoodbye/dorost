@@ -1,0 +1,109 @@
+# everyday Finglish, one preferred spelling each. "v present past" lines are conjugated by tests/Program.cs (mode finglish)
+v kon kard
+v r raft
+v g goft
+v zan zad
+v khor khord
+v bin did
+v dun dunest
+v tun tunest
+v gir gereft
+v mun mund
+v khun khund
+v rizz rikht
+v riz rikht
+v bar bord
+v ar avord
+v d dad
+v sh shod
+v furush furukht
+v forush forukht
+v khar kharid
+v nevis nevesht
+v pors porsid
+v fahm fahmid
+v ras resid
+v tars tarsid
+v khab khabid
+v shin neshast
+v bakhsh bakhshid
+v kesh keshid
+v pich pichid
+v charkh charkhid
+v chasb chasbid
+v gard gasht
+v gozar gozasht
+v zar gozasht
+v andaz andakht
+v saz sakht
+v baz bakht
+v shnas shenakht
+v shenas shenakht
+v shnav shenid
+v feres ferestad
+v frest ferestad
+v ferest ferestad
+v dar dasht
+v pokht pokht
+v paz pokht
+v push pushid
+v khand khandid
+v raghs raghsid
+v pasand pasandid
+v parid parid
+v par parid
+v davon david
+v dav david
+v kub kubid
+v kosh kosht
+v bor borid
+v chin chid
+v shur shost
+v baf baft
+v talab talabid
+v larz larzid
+v jang jangid
+v band bast
+v sukh sukht
+v suz sukht
+v khandun khandund
+v resun resund
+v fahmun fahmund
+v tarsun tarsund
+v neshun neshund
+v chasbun chasbund
+v pichun pichund
+v charkhun charkhund
+v khabun khabund
+v gardun gardund
+v shekan shekast
+v shkan shekast
+v oft oftad
+v yoft oftad
+v gam gasht
+v amuz amukht
+v pazir pazirofte
+v afrin afarid
+v deh dad
+v bash bud
+n ketab khune mashin gushi kar pul doost dust barname baz bazi khab ab nun ghaza sham nahar sobhane ruz shab hafte mah sal saat daghighe sanie vaght moshkel soal javab esm shomare adres
+n kash dash pish baba maman dadash khahar baradar pedar madar pesar dokhtar bache zan shohar hamsar khanevade famil amu dayi khale ame dustdokhtar dustpesar rafigh hamkar rayis moalem ostad daneshju doctor
+n dast pa sar cheshm gush dahan dandun mu surat del ghalb badan pust kamar shekam zanu angosht gardan
+n shahr keshvar mahale khiabun kuche meydun jade park forushgah maghaze restoran daneshgah madrese kelas bimarestan daroukhune darukhune edare sherkat bank
+n film ahang aks video gheyme gheymat fekr harf kalame matn payam peygham zang tamas khabar ghese dastan film ghaziye mozu chiz ja rah kelid dar panjere otagh divar miz sandali takht lebas kafsh kif shalvar pirhan kolah
+n gol derakht hayvun sag gorbe mahi morgh asb khers aseman zamin darya kuh jangal khorshid setare hava barun barf bad atish atash
+n ezdevaj talagh tavalod marg zendegi eshgh nafar mardom adam ensan donya khoda din namaz ruze eid nowruz safar tatil bilit hotel
+n code site app file folder internet vpn proxy server laptop kampyuter kamputer mobile shabake systeme system windows ekran mus keyboard safhe safheye ramz hesab kart pardakht kharid sefaresh post baste
+n ehsas naro hal hale ruhiye asab estres tars khande gerye khoshhali narahati dard mariz bimari ghors varzesh tamrin badansazi mosabeghe futbal footbal tim barande bakht bord
+n gap chat gorooh guruh kanal ozv modir link estori post like follow
+w salam:سلام khubi:خوبی khub:خوب khubam:خوبم khubid:خوبید khubin:خوبین chetori:چطوری chetorin:چطورین chetorid:چطورید chetor:چطور chekhabar:چخبر che:چه chi:چی khabar:خبر mamnun:ممنون mamnunam:ممنونم merci:مرسی mersi:مرسی dastet:دستت dard:درد nakone:نکنه ghorbunet:قربونت ghorbanet:قربانت ghorbunam:قربونم fadat:فدات fadatam:فداتم eshgham:عشقم azizam:عزیزم aziz:عزیز jan:جان jun:جون junam:جونم khodahafez:خداحافظ khodafez:خدافظ felan:فعلا movazeb:مواظب bash:باش bashe:باشه bashim:باشیم basham:باشم bashi:باشی bashan:باشن
+w man:من to:تو u:او un:اون in:این ma:ما shoma:شما ina:اینا una:اونا ishun:ایشون khodam:خودم khodet:خودت khodesh:خودش khodemun:خودمون khodetun:خودتون khodeshun:خودشون khod:خود mano:منو toro:تورو uno:اونو ino:اینو maro:مارو behem:بهم behet:بهت behesh:بهش behemun:بهمون behetun:بهتون beheshun:بهشون azam:ازم azat:ازت azash:ازش baham:باهام bahat:باهات bahash:باهاش baham:باهم
+w ke:که ye:یه yek:یک do:دو se:سه chahar:چهار panj:پنج shish:شیش haft:هفت hasht:هشت noh:نه dah:ده bist:بیست sad:صد hezar:هزار milyun:میلیون va:و ro:رو ra:را az:از be:به ba:با bi:بی dar:در bara:برا baraye:برای baram:برام barat:برات barash:براش baramun:برامون baratun:براتون bar:بار ta:تا ya:یا ham:هم ama:اما vali:ولی chon:چون age:اگه pas:پس hala:حالا alan:الان hanuz:هنوز dige:دیگه faghat:فقط shayad:شاید bayad:باید hatman:حتما aslan:اصلا vaghean:واقعا masalan:مثلا taghriban:تقریبا daghighan:دقیقا kamelan:کاملا ghablan:قبلا badan:بعدا badesh:بعدش bad:بد baad:بعد ghabl:قبل yani:یعنی lotfan:لطفا bebakhshid:ببخشید bebakhshin:ببخشین
+w are:آره na:نه bale:بله kheyli:خیلی kami:کمی yekam:یکم ziad:زیاد kam:کم hame:همه hamash:همش hamin:همین hamun:همون hamishe:همیشه hichvaght:هیچوقت hichi:هیچی hich:هیچ hichkas:هیچکس harchi:هرچی harki:هرکی harja:هرجا har:هر baghiye:بقیه chand:چند chanta:چندتا chera:چرا koja:کجا kojayi:کجایی kojaei:کجایی kojast:کجاست key:کی ki:کی kie:کیه chie:چیه chiye:چیه chieh:چیه chika:چیکا chikar:چیکار cheghad:چقد cheghadr:چقدر enghad:انقد enghadr:انقدر kodum:کدوم kudum:کدوم inja:اینجا unja:اونجا injuri:اینجوری unjuri:اونجوری intori:اینطوری untori:اونطوری chejuri:چجوری
+w emruz:امروز diruz:دیروز farda:فردا pasfarda:پسفردا emshab:امشب dishab:دیشب parirooz:پریروز sobh:صبح zohr:ظهر asr:عصر ghorub:غروب zud:زود dir:دیر alaan:الان shanbe:شنبه yekshanbe:یکشنبه doshanbe:دوشنبه seshanbe:سهشنبه chaharshanbe:چهارشنبه panjshanbe:پنجشنبه jome:جمعه emsal:امسال parsal:پارسال
+w hast:هست hastam:هستم hasti:هستی hastim:هستیم hastin:هستین hastid:هستید hastan:هستن nist:نیست nistam:نیستم nisti:نیستی nistim:نیستیم nistin:نیستین nistan:نیستن bod:بود bodam:بودم bodi:بودی bodim:بودیم bodin:بودین bodan:بودن bode:بوده nabod:نبود nabodam:نبودم nabodi:نبودی nabodan:نبودن daram:دارم dari:داری dare:داره darim:داریم darin:دارین darid:دارید daran:دارن nadaram:ندارم nadari:نداری nadare:نداره nadarim:نداریم nadarin:ندارین nadaran:ندارن
+w mikham:میخوام mikhay:میخوای mikhad:میخواد mikhaym:میخوایم mikhayn:میخواین mikhan:میخوان nemikham:نمیخوام nemikhay:نمیخوای nemikhad:نمیخواد nemikhaym:نمیخوایم nemikhan:نمیخوان bekham:بخوام bekhay:بخوای bekhad:بخواد bekhan:بخوان mikhastam:میخواستم mikhasti:میخواستی mikhast:میخواست khastam:خواستم khasti:خواستی khast:خواست nakhastam:نخواستم
+w miam:میام miay:میای miad:میاد miaym:میایم miayn:میاین mian:میان nemiam:نمیام nemiay:نمیای nemiad:نمیاد nemian:نمیان biam:بیام bia:بیا biay:بیای biad:بیاد biaym:بیایم biayn:بیاین bian:بیان naya:نیا umad:اومد umadam:اومدم umadi:اومدی umadim:اومدیم umadin:اومدین umadan:اومدن umade:اومده nayumad:نیومد nayumadam:نیومدم nayumadi:نیومدی boro:برو berim:بریم bezar:بذار bezaram:بذارم mizaram:میذارم mizare:میذاره gozashtam:گذاشتم bede:بده begu:بگو bego:بگو bebin:ببین beshin:بشین pasho:پاشو bekhab:بخواب befrest:بفرست goftam:گفتم begir:بگیر negah:نگاه gush:گوش
+w halet:حالت halam:حالم hal:حال khastam:خستم khaste:خسته khoshhal:خوشحال khoshhalam:خوشحالم narahat:ناراحت narahatam:ناراحتم mariz:مریض asabani:عصبانی delam:دلم delet:دلت tang:تنگ shode:شده tanha:تنها khosh:خوش khoshet:خوشت khosham:خوشم khoshesh:خوشش bahal:باحال bahale:باحاله ghashang:قشنگ khoshgel:خوشگل zesht:زشت ziba:زیبا ali:علی aali:عالی alie:عالیه khube:خوبه bade:بده behtar:بهتر behtarin:بهترین badtar:بدتر bozorg:بزرگ kuchik:کوچیک jadid:جدید ghadimi:قدیمی geran:گرون gerun:گرون arzun:ارزون sakht:سخت rahat:راحت asun:آسون garm:گرم sard:سرد tamum:تموم shoru:شروع dorost:درست dorosteh:درسته dorste:درسته dorose:درسته ghalat:غلط eshtebah:اشتباه mohem:مهم jaleb:جالب khafan:خفن lazem:لازم momken:ممکن momkene:ممکنه malum:معلوم malume:معلومه motmaen:مطمئن motmaenam:مطمئنم amade:آماده
+w dustet:دوستت dustam:دوستم dusesh:دوسش duset:دوست doset:دوست dost:دوست ye:یه tu:تو ru:رو zir:زیر bala:بالا payin:پایین jelo:جلو aghab:عقب posht:پشت kenar:کنار birun:بیرون dakhel:داخل bein:بین vasat:وسط chap:چپ rast:راست dur:دور nazdik:نزدیک inke:اینکه unke:اونکه chonke:چونکه vaghti:وقتی ghablesh:قبلش akhar:آخر avval:اول aval:اول dobare:دوباره baz:باز bishtar:بیشتر kamtar:کمتر avaz:عوض manzur:منظور manzuram:منظورم manzuret:منظورت nazar:نظر nazaret:نظرت nazaram:نظرم moshkeli:مشکلی dastam:دستم khabari:خبری yadam:یادم yadet:یادت yadesh:یادش raft:رفت hesse:حسه hes:حس ghol:قول rast:راست dorugh:دروغ rasti:راستی akhe:آخه vay:وای ey:ای ay:آی boos:بوس bus:بوس bekhoda:بخدا inshallah:انشالله mashallah:ماشالله valla:والا ajab:عجب chashm:چشم befarma:بفرما befarmayid:بفرمایید khahesh:خواهش mikonam:میکنم khasteh:خسته nabashi:نباشی nabashid:نباشید
+n vaziyat vaziye agha khanum hagh ghanun jense kolan aghl bahs

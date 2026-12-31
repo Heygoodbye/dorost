@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><Nullable>enable</Nullable><InvariantGlobalization>true</InvariantGlobalization></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\src\Lexicon.cs;..\src\English.cs;..\src\Grammar.cs;..\src\Usage.cs;..\src\Persian.cs;..\src\Engine.cs;..\src\Finglish.cs" />
+    <EmbeddedResource Include="..\src\words.bin" LogicalName="words.bin" />
+    <EmbeddedResource Include="..\src\forms.tsv" LogicalName="forms.tsv" />
+    <EmbeddedResource Include="..\src\finglish.tsv" LogicalName="finglish.tsv" />
+  </ItemGroup>
+</Project>

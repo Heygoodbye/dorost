@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>Dorost</RootNamespace>
+    <AssemblyName>Dorost</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>درست‌نویس</Product>
+    <StartupObject>Dorost.Program</StartupObject>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\assets\dorost.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <!-- small footprint -->
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>false</TieredPGO>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="words.bin" LogicalName="words.bin" />
+    <EmbeddedResource Include="forms.tsv" LogicalName="forms.tsv" />
+    <EmbeddedResource Include="finglish.tsv" LogicalName="finglish.tsv" />
+    <Resource Include="..\assets\Vazirmatn-Regular.ttf" Link="fonts\Vazirmatn-Regular.ttf" />
+    <Resource Include="..\assets\Vazirmatn-Bold.ttf" Link="fonts\Vazirmatn-Bold.ttf" />
+    <Resource Include="..\assets\logo.png" Link="logo.png" />
+    <Content Include="..\licenses\*" Link="licenses\%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
