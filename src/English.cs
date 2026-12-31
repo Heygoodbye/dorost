@@ -36,7 +36,8 @@ public sealed class English
         "embarass embarrass|embarassing embarrassing|foriegn foreign|foward forward|gaurd guard|happend happened|immediatly immediately|independant independent|" +
         "knowlege knowledge|libary library|maintainance maintenance|millenium millennium|noticable noticeable|ocasion occasion|persistant persistent|posession possession|" +
         "prefered preferred|publically publicly|reccomend recommend|recomend recommend|refered referred|restaraunt restaurant|rythm rhythm|sincerly sincerely|" +
-        "suprise surprise|suprised surprised|thru through|truely truly|vaccum vacuum|vegtable vegetable|yestarday yesterday|yesturday yesterday|wether whether|wheather weather");
+        "suprise surprise|suprised surprised|thru through|truely truly|vaccum vacuum|vegtable vegetable|yestarday yesterday|yesturday yesterday|wether whether|wheather weather|" +
+        "buyed bought|goed went|eated ate|teached taught|catched caught|thinked thought|maked made|runned ran|writed wrote|comed came|knowed knew|speaked spoke|gived gave|taked took|leaved left|finded found|feeled felt|sleeped slept|keeped kept|breaked broke|drived drove|falled fell|choosed chose|drinked drank|swimmed swam|sended sent|spended spent|losed lost|meeted met|winned won|forgeted forgot|standed stood|holded held|understanded understood|builded built|throwed threw|growed grew|flied flew|hurted hurt|cutted cut|readed read|sitted sat|heared heard|sayed said|selled sold|bringed brought|weared wore|begined began|gotted got|payed paid|childs children|childrens children|womans women|foots feet|tooths teeth|sheeps sheep|fishs fish|forgoted forgot|forgotted forgot|telled told|tolded told|stealed stole|waked woke|hitted hit|letted let|setted set|costed cost|earlyer earlier|moust most|beatiful beautiful|beautifull beautiful|diffrent different|diferent different|importent important|intelegent intelligent|tomarrow tomorrow|alway always|somthing something|nothin nothing|evry every|evrything everything|exellent excellent|necessery necessary|freindly friendly|oportunity opportunity|experiance experience|profesional professional");
 
     private static Dictionary<string, string> Table(string s) =>
         s.Split('|').Select(p => p.Split(' ')).GroupBy(p => p[0]).ToDictionary(g => g.Key, g => g.First()[1].Replace('_', ' '));
@@ -46,9 +47,9 @@ public sealed class English
         "their there they're|your you're|its it's|then than|to too|loose lose|affect effect|where were|whose who's|form from|quite quiet|breath breathe|" +
         "advice advise|think thing|an and|of off|weather whether|accept except|passed past|peace piece|brake break|know now|new knew|no know|" +
         "right write|week weak|bored board|hole whole|wear where|hear here|son sun|meat meet|plane plain|lead led|lives leaves|live leave|desert dessert|were we're|well we'll|" +
-        "though through thought|threw through|were was|principal principle|bean been|sea see|hi high|wait weight|ones once|steal steel|tired tried|" +
+        "though through thought|threw through|principal principle|bean been|sea see|hi high|wait weight|ones once|steal steel|tired tried|" +
         "fell feel|felt left|trail trial|angel angle|diary dairy|bear beer|sweet sweat|choose chose|chose choose|life live|message massage|word world|" +
-        "we're where|now not|then them|them then|cloths clothes|safe save|save safe|prize price|price prize");
+        "we're where|now not|then them|them then|cloths clothes|safe save|save safe|replay reply|prize price|price prize");
 
     private static Dictionary<string, string[]> Sets(string s)
     {
@@ -77,7 +78,7 @@ public sealed class English
     private bool Derived(string w)
     {
         foreach (string p in Prefixes)
-            if (w.Length - p.Length >= 4 && w.StartsWith(p, StringComparison.Ordinal) && _lex.Find(w.AsSpan(p.Length)) is >= 0 and var id && _lex.Log(id) > -5.7) return true;
+            if (w.Length - p.Length >= 4 && w.StartsWith(p, StringComparison.Ordinal) && _lex.Find(w.AsSpan(p.Length)) is >= 0 and var id && _lex.Log(id) > -5.7 && (_lex.Flags(id) & 1) == 0) return true;
         return false;
     }
 
@@ -102,7 +103,7 @@ public sealed class English
     public string Fix(string s)
     {
         if (_o.Shorthand) s = Grammar.Expand(s);
-        s = Spell(s);
+        if (_o.Spelling) s = Spell(s);
         if (_o.Grammar) s = Grammar.Apply(Usage.Apply(s, Notes), Notes);
         s = Shape(s);
         return s;
@@ -210,7 +211,7 @@ public sealed class English
                     if (k >= 0) list.Add(new(Like(raw, o), k, k, w.Length <= 3 && o.Length <= 3 ? -4.2 : -3.6));
                 }
             // a rare word next to a very common look-alike is suspicious
-            if (w.Length >= 4 && _lex.Log(id) < -6.9 && (_lex.Flags(id) & 1) == 0)
+            if (w.Length >= 4 && !w.Contains('\'') && _lex.Log(id) < -6.9 && (_lex.Flags(id) & 1) == 0)
                 foreach (var h in _lex.Near(w, 1))
                     if (h.Id != id && _lex.Log(h.Id) > -5) list.Add(new(Like(raw, h.Word), h.Id, h.Id, -Cost(w, h.Word) - 1.2));
             return list;
@@ -230,11 +231,17 @@ public sealed class English
             if (h.Word.Length == 1) continue;
             double cost = Cost(w, h.Word);
             // three unrelated slips in one word is a different word, not a typo
-            if (cost > (h.Distance >= 3 ? 5.2 : 6.6)) continue;
+            if (cost > (h.Distance >= 3 ? w.Length >= 9 ? 7.1 : w.Length == 8 ? 6.0 : 5.2 : 6.6)) continue;
             if (h.Distance >= 2 && w.Length <= 7 && cost > 5.0) cost += 0.8;
             if ((_lex.Flags(h.Id) & 1) != 0) cost += 0.7;
             list.Add(new(Case(Like(raw, h.Word), h.Id, h.Word), h.Id, h.Id, -cost));
         }
+        // re+ching: a very common word one small slip away beats a made-up compound
+        if (keep == 2.9 && list.Any(c => c.First >= 0 && c.Score >= -2.3 && _lex.Log(c.First) > -5.2)) list[0] = list[0] with { Score = 0.5 };
+        // imidatly: many letters missing, but it sounds the same
+        if (list.Count == 1 && w.Length >= 8 && keep < 0)
+            foreach (var h in _lex.Near(w, 4))
+                if (_lex.Log(h.Id) > -5.6 && (_lex.Flags(h.Id) & 1) == 0 && h.Word[0] == w[0] && h.Word.Length > w.Length && Phonetic(w) == Phonetic(h.Word)) list.Add(new(Like(raw, h.Word), h.Id, h.Id, -4));
         // localy, familys
         if (w.Length > 4 && w.EndsWith("ly")) Ending(w[..^2] + "lly"); else if (w.Length > 4 && w.EndsWith("y")) Ending(w[..^1] + "ly");
         if (w.Length > 4 && w.EndsWith("ys")) Ending(w[..^2] + "ies");
@@ -319,10 +326,15 @@ public sealed class English
     private static string Like(string raw, string word) =>
         raw.Length > 1 && raw.All(c => !char.IsLower(c)) ? word.ToUpperInvariant() : char.IsUpper(raw[0]) ? Capital(word) : word;
 
+    // the word list only knows these as abbreviations
+    private static readonly HashSet<string> Initial = new("sam ira dec apr".Split(' ')), Plain = new("hm et de dat se di un ot od aa bo bs gi ie pe nd ap rv ing ko ba va wa wi il ri ar bb mc sa ss bp br ma la ps bc".Split(' '));
+
     /// <summary>The dictionary's own capitals (London, GitHub), when the text has none.</summary>
     private string Case(string raw, int id, string lower)
     {
         if (lower == "i" || lower.StartsWith("i'")) return Capital(raw);
+        if (Initial.Contains(lower)) return _o.Capitals ? Capital(raw) : raw;
+        if (Plain.Contains(lower)) return raw;
         int f = _lex.Flags(id);
         if ((f & 3) == 0 || !_o.Capitals) return raw;
         if (raw.Length > 1 && raw.All(c => !char.IsLower(c))) return raw;

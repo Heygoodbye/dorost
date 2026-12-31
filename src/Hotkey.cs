@@ -68,7 +68,7 @@ public sealed class Hotkey : IDisposable
         {
             void Finish(Shortcut? s) { Capture = null; _candidate = 0; _ui.BeginInvoke(() => done(s)); }
             if (down && Shortcut.Flag(vk) != 0) { _candidate = _down.Count == 1 ? vk : 0; return false; }
-            if (down) { if (vk == 0x1B) { Finish(null); return true; } if ((mods & 11) != 0 || vk is >= 0x70 and <= 0x87) { Finish(new Shortcut(vk, mods)); return true; } return true; }
+            if (down) { if (vk == 0x1B) { Finish(null); return true; } if (mods == 1 && "ACVXZYSF".Contains((char)vk)) return true; if ((mods & 11) != 0 || vk is >= 0x70 and <= 0x87) { Finish(new Shortcut(vk, mods)); return true; } return true; }
             if (vk == _candidate) Finish(new Shortcut(vk, 0));
             return false;
         }
@@ -83,12 +83,16 @@ public sealed class Hotkey : IDisposable
             return true;
         }
         if (vk != s.Key) { if (down) { _clean = false; _tapped = 0; } return false; }
-        if (down) { if (!repeat) { _pressed = now; _clean = _down.Count == 1; } return false; }
+        if (down) { if (!repeat) { _pressed = now; _clean = _down.Count == 1; if (real) Clicked(); } return false; }
+        if (real && Clicked()) _clean = false;                                              // Shift+click is not a tap
         if (!_clean || now - _pressed > 300) { _tapped = 0; return false; }
         if (_tapped != 0 && now - _tapped < 420) { _tapped = 0; _ui.BeginInvoke(() => Fired?.Invoke()); }
         else _tapped = now;
         return false;
     }
+
+    /// <summary>A mouse button is down, or went down since the last call.</summary>
+    private static bool Clicked() { bool any = false; foreach (int b in new[] { 1, 2, 4 }) any |= Native.GetAsyncKeyState(b) != 0; return any; }
 
     public void Dispose() { if (_hook != IntPtr.Zero) Native.UnhookWindowsHookEx(_hook); }
 }

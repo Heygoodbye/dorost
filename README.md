@@ -46,6 +46,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```powershell
 dotnet run --project tests -c Release -- cases tests/cases.txt
 dotnet run --project tests -c Release -- cases tests/grammar.txt
+dotnet run --project tests -c Release -- same tests/correct.txt
 ```
 
 ## ساخت دوباره‌ی دیتابیس

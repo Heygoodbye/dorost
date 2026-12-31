@@ -71,7 +71,7 @@ public sealed class Engine
     private sealed record Piece(string Text, Lang Lang);
 
     private static readonly Regex Shield = new(
-        @"(?m:^[ \t>$]*(?:(?:npm|npx|yarn|pnpm|pip3?|sudo|cd|mkdir|apt|brew|winget|choco|dotnet|docker|kubectl|git|cargo|curl|wget|ssh|scp|adb|gh)[ \t]+(?:install|i|run|add|build|push|pull|commit|clone|checkout|init|start|stop|test|publish|remove|update|upgrade|status|log|merge|rebase|fetch|branch|exec|compose|ps|get|apt|-)\b.*)$)|`[^`\n]+`|(?:https?|ftp|file)://\S+|\bwww\.\S+|[\w.+-]+@[\w-]+\.[\w.-]+|(?<![\w])[@#][\w\u0600-\u06FF\u200c]+|\b[A-Za-z]:[\\/]\S*|(?<!\S)[~.]{0,2}/[\w./-]+|(?<!\S)--?[a-z][\w-]*|" +
+        "[\uE000-\uF8FF]+|" + @"(?m:^[ \t>$]*(?:(?:npm|npx|yarn|pnpm|pip3?|sudo|cd|mkdir|apt|brew|winget|choco|dotnet|docker|kubectl|git|cargo|curl|wget|ssh|scp|adb|gh)[ \t]+(?:install|i|run|add|build|push|pull|commit|clone|checkout|init|start|stop|test|publish|remove|update|upgrade|status|log|merge|rebase|fetch|branch|exec|compose|ps|get|apt|-)\b.*)$)|`[^`\n]+`|(?:https?|ftp|file)://\S+|\bwww\.\S+|[\w.+-]+@[\w-]+\.[\w.-]+|(?<![\w])[@#][\w\u0600-\u06FF\u200c]+|\b[A-Za-z]:[\\/]\S*|(?<!\S)[~.]{0,2}/[\w./-]+|(?<!\S)--?[a-z][\w-]*|" +
         @"\b[\w-]+\.(?:com|ir|org|net|io|dev|app|ai|co|me|exe|txt|json|js|ts|tsx|jsx|cs|py|md|html|css|cpp|h|kt|java|zip|png|jpg|pdf|docx|xlsx|sh|bat|ps1|yml|yaml|toml|xml|sql|dll|log|cfg|conf|ini)\b(?:/\S*)?|" +
         @"\b(?=\w*_)(?=\w*[A-Za-z])\w+\b|\b(?=[A-Za-z]*\d)(?=\d*[A-Za-z])(?!\d+(?:am|pm)\b)[A-Za-z\d]+(?:[.-][A-Za-z\d]+)*\b|\b[A-Za-z_]\w*\(\)?", RegexOptions.Compiled);
 
@@ -79,7 +79,9 @@ public sealed class Engine
     {
         // things that must never be touched become single private characters
         var kept = new List<string>(); _en.Notes.Clear();
-        string s = Shield.Replace(text, m => { if (kept.Count >= 6000) return m.Value; kept.Add(m.Value); return ((char)('\uE000' + kept.Count - 1)).ToString(); });
+        bool full = false;
+        string s = Shield.Replace(text, m => { if (kept.Count >= 6000) { full = true; return m.Value; } kept.Add(m.Value); return ((char)('\uE000' + kept.Count - 1)).ToString(); });
+        if (full) return new Result(text, text, Array.Empty<Fix>());
         var lines = Regex.Split(s, @"(\r\n|\r|\n)");
         var sb = new StringBuilder(); var switched = new List<(string Old, string New, Kind Kind)>();
         foreach (string line in lines) sb.Append(line.Length == 0 || line[0] is '\r' or '\n' ? line : Line(line, switched));
@@ -117,7 +119,7 @@ public sealed class Engine
             if (run.Length == 0) return;
             string t = run.ToString();
             string lead = t[..^t.TrimStart().Length], tail = t[t.TrimEnd().Length..], body = t.Trim();
-            sb.Append(lead).Append(body.Length == 0 ? "" : now == Lang.Fing ? body : now == Lang.Fa ? _fa.Fix(body) : _o.Spelling ? _en.Fix(body) : body).Append(tail);
+            sb.Append(lead).Append(body.Length == 0 ? "" : now == Lang.Fing ? body : now == Lang.Fa ? _fa.Fix(body) : _en.Fix(body)).Append(tail);
             run.Clear();
         }
         foreach (string p in parts)

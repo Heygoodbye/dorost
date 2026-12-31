@@ -41,8 +41,10 @@ public static class Grammar
         Add(@"(want|wants|need|needs|have|has|had|going|like|wanted|able) to by (a|an|the|some|new|it|one|more|this|that)", "$1 to buy $2");
         Add(@"the whether(?! or\b)", "the weather");
         // then / than, to / too, lose
-        Add(@"(more|less|better|worse|bigger|smaller|faster|slower|older|younger|higher|lower|easier|harder|cheaper|stronger|taller|longer|shorter|greater|earlier|later|rather|other) then(?= (?:i|you|he|she|it|we|they|me|him|her|us|them|my|your|his|our|their|this|that|these|those|the|a|an|ever|before|any|one|two|\d+))", "$1 than");
-        Add(@"to (much|many|late|early|expensive|difficult|slow|fast|big|small|bad|tired|busy|hot|cold)(?= (?:to|for|work|time|money|people|of|and)\b|[.!?,]|$)", m => Previous(m, @"\b(?:is|are|was|were|be|it['’]s|i['’]m|you['’]re|way|not|got|came|too|eat|ate|have|has|had|there['’]s|spend|spent|drink|asking)\s+$") ? "too " + m.Groups[1].Value : m.Value);
+        Add(@"(more|less|better|worse|bigger|hotter|colder|warmer|richer|nicer|smarter|lighter|thinner|happier|smaller|faster|slower|older|younger|higher|lower|easier|harder|cheaper|stronger|taller|longer|shorter|greater|earlier|later|rather|other) then(?= (?:i|you|he|she|it|we|they|me|him|her|us|them|my|your|his|our|their|this|that|these|those|the|a|an|ever|before|any|one|two|yesterday|last|expected|usual|\d+))", "$1 than");
+        Add(@"more ([a-z]+(?:ful|ive|ing|ous|ent|ant|able|ible|al|ic|ed|ly|ular|ult)|modern|recent|complex|simple|important) then(?= (?:i|you|he|she|it|we|they|me|him|her|us|them|my|your|his|our|their|this|that|the|a|an|ever|before)\b)", "more $1 than");
+        Add(@"its (?:to|too) (much|many|late|early|expensive|difficult|slow|fast|big|small|bad|hot|cold|hard|easy|far|long|dangerous|loud|dark|heavy|short)(?= (?:to|for|today|now|here|there|and|but|i)\b|[.!?,]|$)", "it's too $1");
+        Add(@"to (much|many|late|early|expensive|difficult|slow|fast|big|small|bad|tired|busy|hot|cold)(?= (?:to|for|work|time|money|people|of|and|today|now|here|there|in|at|tonight|right|already|but|because)\b|[.!?,]|$)", m => Previous(m, @"\b(?:is|its|are|was|were|be|it['’]s|i['’]m|you['’]re|way|not|got|came|too|eat|ate|have|has|had|there['’]s|spend|spent|drink|asking)\s+$") ? "too " + m.Groups[1].Value : m.Value);
         Add(@"me to(?=[.!?]|$)", m => Previous(m, @"(?:^|[.!?,]\s*)$") ? "me too" : m.Value);
         Add(@"(to|will|gonna|won['’]t|don['’]t|can['’]t|would|might|could|did|didn['’]t) loose", "$1 lose");
         // agreement

@@ -21,6 +21,7 @@ public partial class MainWindow : Window
         InitializeComponent();
         SourceInitialized += (_, _) => { int on = 1; Native.DwmSetWindowAttribute(new WindowInteropHelper(this).Handle, 20, ref on, 4); };
         Closed += (_, _) => { _c.Changed -= Refresh; _c.Hotkey.Capture = null; };
+        Deactivated += (_, _) => { if (_c.Hotkey.Capture is { } waiting) { _c.Hotkey.Capture = null; waiting(null); } };   // never swallow keys meant for another window
         _c.Changed += Refresh;
         BuildOptions(); Refresh();
         Try.Text = "i dont know waht hapened yesterday\nsalam chetori?\nsghl o,fd\nنمی دونم چرا کتاب ها گم شدن";
@@ -59,7 +60,7 @@ public partial class MainWindow : Window
         foreach (string w in _c.Settings.Words.OrderBy(x => x))
         {
             var b = new Button { Content = w + "   ✕", Margin = new Thickness(0, 0, 8, 8), ToolTip = "حذف", FlowDirection = Popup.Direction(w) };
-            b.Click += (_, _) => { _c.Settings.Words.Remove(w); _c.SettingsChanged(); };
+            b.Click += (_, _) => { _c.Settings.Forget(w); _c.SettingsChanged(); };
             WordList.Children.Add(b);
         }
     }
@@ -123,7 +124,7 @@ public partial class MainWindow : Window
     private void WordKey(object s, KeyEventArgs e) { if (e.Key == Key.Enter) WordAdd(s, e); }
     private void WordAdd(object s, RoutedEventArgs e)
     {
-        foreach (string w in NewWord.Text.Split(' ', StringSplitOptions.RemoveEmptyEntries)) _c.Settings.Words.Add(w);
+        foreach (string w in NewWord.Text.Split(' ', StringSplitOptions.RemoveEmptyEntries)) _c.Settings.Learn(w);
         NewWord.Clear(); _c.SettingsChanged();
     }
 }

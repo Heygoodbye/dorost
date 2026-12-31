@@ -74,7 +74,7 @@ public sealed class Controller : IDisposable
     public async Task Fix()
     {
         if (_busy) return;
-        _busy = true;
+        _busy = true; _typed = false; _last = null;
         List<(uint, byte[])>? saved = null; bool touched = false;
         try
         {
@@ -83,21 +83,24 @@ public sealed class Controller : IDisposable
             if (Consoles.Contains(cls)) { _popup.ShowMessage("توی ترمینال کار نمی‌کنم", "تا دستوری ناخواسته عوض نشه", false); return; }
             if (!await Released()) return;
 
-            _at = hwnd; saved = Native.Backup(_window.Handle); touched = true;
+            _at = hwnd; saved = Native.Backup(_window.Handle);
+            if (saved == null) { _popup.ShowMessage("کلیپ‌بورد در دسترس نیست", "یه بار دیگه بزن", false); return; }
+            touched = true; _before = Native.GetClipboardSequenceNumber();
             string? text = await Take(); bool line = false;
             if (string.IsNullOrWhiteSpace(text))
             {
                 Press(Shift, Home); await Task.Delay(40);
                 text = await Take(); line = true;
             }
-            if (string.IsNullOrWhiteSpace(text)) { if (line) Press(Right); _popup.ShowMessage("متنی پیدا نکردم", "روی نوشته کلیک کن یا انتخابش کن", false); return; }
+            if (string.IsNullOrWhiteSpace(text)) { if (line && text != null) Press(Right); _popup.ShowMessage("متنی پیدا نکردم", "روی نوشته کلیک کن یا انتخابش کن", false); return; }
             if (text.Length > 50_000) { if (line) Press(Right); _popup.ShowMessage("متن خیلی بلنده", "یه تیکه‌ی کوچیک‌تر انتخاب کن", false); return; }
 
             var r = await Correct(text);
             if (Native.GetForegroundWindow() != hwnd) return;
+            if (_typed) { _popup.ShowMessage("وسط کار تایپ کردی", "به متنت دست نزدم؛ یه بار دیگه بزن", false); return; }
             if (r.Fixes.Count == 0) { if (line) Press(Right); _popup.ShowMessage("همه‌چیز درست بود", null, true); return; }
             if (!await Paste(r.After)) { _popup.ShowMessage("کلیپ‌بورد در دسترس نیست", "یه بار دیگه بزن", false); return; }
-            (_last, _target, _line, _typed) = (r, hwnd, line, false);
+            (_last, _target, _line) = (r, hwnd, line);
             Recent.Insert(0, r); if (Recent.Count > 30) Recent.RemoveAt(30);
             Settings.Total += Popup.Count(r); Settings.Save();
             _popup.ShowFixes(r, Settings.Seconds); Changed?.Invoke();
@@ -107,6 +110,7 @@ public sealed class Controller : IDisposable
         finally { if (touched) await PutBack(saved); _busy = false; }
     }
 
+    private uint _before;                                                                   // clipboard state when the job started
     private IntPtr _at;                                                                     // the window this job started in
     /// <summary>Keys go only to the window the job started in, never to one that came to the front meanwhile.</summary>
     private void Press(params ushort[] keys)
@@ -141,6 +145,7 @@ public sealed class Controller : IDisposable
     private async Task PutBack(List<(uint, byte[])>? saved)
     {
         await Task.Delay(350);                                                              // slow apps read the clipboard late
+        if (Native.GetClipboardSequenceNumber() == _before) return;                         // nothing was copied: the user's clipboard is still there
         // somebody copied something meanwhile: theirs wins
         if (_own != 0 && Native.GetClipboardSequenceNumber() != _own) return;
         Native.Restore(_window.Handle, saved); _own = Native.GetClipboardSequenceNumber();
@@ -159,11 +164,11 @@ public sealed class Controller : IDisposable
             _at = _target; Press(Ctrl, 0x5A); await Task.Delay(90);
             if (one == null) { _last = null; _popup.ShowMessage("برگشت به حالت اول", null, true); return; }
 
-            if (one.Kind is Kind.Spelling or Kind.Finglish or Kind.Layout) foreach (string w in one.Old.Split(' ', StringSplitOptions.RemoveEmptyEntries)) if (w.Trim('.', ',', '!', '?', ':', ';', '؟', '،') is { Length: > 0 } x) Settings.Words.Add(x);
+            if (one.Kind is Kind.Spelling or Kind.Finglish or Kind.Layout) foreach (string w in one.Old.Split(' ', StringSplitOptions.RemoveEmptyEntries)) if (w.Trim('.', ',', '!', '?', ':', ';', '؟', '،') is { Length: > 0 } x) Settings.Learn(x);
             Settings.Save();
             var rest = last.Without(one); _last = rest;
             if (rest.Fixes.Count == 0) { _last = null; _popup.ShowMessage(one.Kind is Kind.Spelling or Kind.Finglish or Kind.Layout ? "برگشت؛ یادم می‌مونه" : "برگشت", null, true); Changed?.Invoke(); return; }
-            saved = Native.Backup(_window.Handle); touched = true;
+            saved = Native.Backup(_window.Handle); touched = saved != null; _before = Native.GetClipboardSequenceNumber();
             string? now = await Take();
             if (!Same(now, last.Before) && _line) { Press(Right); Press(Shift, Home); await Task.Delay(40); now = await Take(); }
             if (!Same(now, last.Before))
@@ -195,7 +200,7 @@ public sealed class Controller : IDisposable
         if (_main != null) Changed?.Invoke();
     }
 
-    public void SettingsChanged() { Settings.Save(); Changed?.Invoke(); }
+    public void SettingsChanged() { Settings.Save(); if (_icon != IntPtr.Zero) Tray(1); Changed?.Invoke(); }
 
     public void Open()
     {

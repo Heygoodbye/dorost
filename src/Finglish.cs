@@ -10,6 +10,9 @@ namespace Dorost;
 /// <summary>Finglish that stays Finglish: "salm chtri" becomes "salam chetori". Spellings that are only a matter of taste (diruz, dirooz, diroz) are left alone.</summary>
 public sealed class Finglish
 {
+    /// <summary>Chat short forms the sounds alone cannot tell apart.</summary>
+    private static readonly Dictionary<string, string> Short = ("khli kheyli|khly kheyli|khyli kheyli|khili kheyli|khbra khabara|khbr khabar|slm salam|slam salam|mrsi mersi|mrc mersi|mn man|frda farda|emrz emruz|dsham dadasham|dsh dadash|azzm azizam|azizm azizam|ghrbnt ghorbanet|brm beram|bgu begu|bgo bego|hlt halet|chtr chetor|khstm khastam|khstam khastam|nmd nemidunam|bshe bashe|bsh bashe|chkar chikar|chikr chikar|gshi gushi|bbkhshid bebakhshid|bbkhsid bebakhshid|khdafz khodafez|khdahafez khodahafez")
+        .Split('|').Select(p => p.Split(' ')).ToDictionary(p => p[0], p => p[1]);
     private readonly record struct Entry(string Latin, string Fa, double Log, string Loose, string Bones);
     private readonly List<Entry> _all = new();
     private readonly Dictionary<string, Entry> _exact = new(), _loose = new();
@@ -45,11 +48,12 @@ public sealed class Finglish
     private static string Bones(string loose) => string.Concat(loose.Where(c => !Vowel(c)));
 
     /// <summary>Written in an accepted way already.</summary>
-    public bool Known(string w) { w = w.ToLowerInvariant(); return _exact.ContainsKey(w) || _loose.ContainsKey(Loose(w)); }
+    public bool Known(string w) { w = w.ToLowerInvariant(); return !Short.ContainsKey(w) && (_exact.ContainsKey(w)) || !Short.ContainsKey(w) && _loose.ContainsKey(Loose(w)); }
 
     private (Entry Entry, double Cost)? Look(string raw, bool guess = true)
     {
         string w = raw.ToLowerInvariant().Replace('’', '\'');
+        if (Short.TryGetValue(w, out var full) && _exact.TryGetValue(full, out var s)) return (s, 0.6);
         if (_exact.TryGetValue(w, out var e)) return (e, 0);
         string k = Loose(w);
         if (k.Length == 0) return null;

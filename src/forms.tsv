@@ -171,7 +171,6 @@ v	age	ages	aged	aged	aging	n
 v	aggravate	aggravates	aggravated	aggravated	aggravating	-
 v	aggregate	aggregates	aggregated	aggregated	aggregating	n
 v	agitate	agitates	agitated	agitated	agitating	-
-v	aid	aids	aided	aided	aiding	n
 v	aim	aims	aimed	aimed	aiming	n
 v	air	airs	aired	aired	airing	n
 v	airlift	airlifts	airlifted	airlifted	airlifting	n
@@ -265,7 +264,6 @@ v	assure	assures	assured	assured	assuring	-
 v	asterisk	asterisks	asterisked	asterisked	asterisking	n
 v	atone	atones	atoned	atoned	atoning	-
 v	atrophy	atrophies	atrophied	atrophied	atrophying	n
-v	attach	attaches	attached	attached	attaching	-
 v	attack	attacks	attacked	attacked	attacking	n
 v	attain	attains	attained	attained	attaining	-
 v	attempt	attempts	attempted	attempted	attempting	-
@@ -347,7 +345,6 @@ v	bash	bashes	bashed	bashed	bashing	n
 v	bask	basks	basked	basked	basking	-
 v	bat	bats	batted	batted	batting	n
 v	batch	batches	batched	batched	batching	n
-v	bath	baths	bathed	bathed	bathing	n
 v	batten	battens	battened	battened	battening	n
 v	batter	batters	battered	battered	battering	n
 v	battle	battles	battled	battled	battling	n
@@ -373,7 +370,6 @@ v	belay	belays	belayed	belayed	belaying	-
 v	belch	belches	belched	belched	belching	n
 v	believe	believes	believed	believed	believing	-
 v	belittle	belittles	belittled	belittled	belittling	-
-v	bell	bells	belled	belled	belling	n
 v	bellow	bellows	bellowed	bellowed	bellowing	n
 v	belly	bellies	bellied	bellied	bellying	n
 v	belong	belongs	belonged	belonged	belonging	-
@@ -448,7 +444,6 @@ v	board	boards	boarded	boarded	boarding	n
 v	boast	boasts	boasted	boasted	boasting	n
 v	boat	boats	boated	boated	boating	n
 v	bob	bobs	bobbed	bobbed	bobbing	n
-v	bod	bods	boded	boded	boding	n
 v	bog	bogs	bogged	bogged	bogging	n
 v	bogey	bogeys	bogeyed	bogeyed	bogeying	n
 v	boil	boils	boiled	boiled	boiling	n
@@ -571,7 +566,6 @@ v	bustle	bustles	bustled	bustled	bustling	n
 v	busy	busies	busied	busied	busying	n
 v	but	buts	butted	butted	butting	-
 v	butcher	butchers	butchered	butchered	butchering	n
-v	butt	butts	butted	butted	butting	n
 v	butter	butters	buttered	buttered	buttering	n
 v	butterfly	butterflies	butterflied	butterflied	butterflying	n
 v	button	buttons	buttoned	buttoned	buttoning	-
@@ -606,7 +600,6 @@ v	capsule	capsules	capsuled	capsuled	capsuling	n
 v	captain	captains	captained	captained	captaining	n
 v	caption	captions	captioned	captioned	captioning	n
 v	capture	captures	captured	captured	capturing	n
-v	car	cars	cared	cared	caring	n
 v	carbonate	carbonates	carbonated	carbonated	carbonating	n
 v	card	cards	carded	carded	carding	n
 v	career	careers	careered	careered	careering	n
@@ -881,7 +874,6 @@ v	coop	coops	cooped	cooped	cooping	n
 v	cooper	coopers	coopered	coopered	coopering	n
 v	cooperate	cooperates	cooperated	cooperated	cooperating	-
 v	coordinate	coordinates	coordinated	coordinated	coordinating	n
-v	cop	cops	coped	coped	coping	n
 v	copy	copies	copied	copied	copying	-
 v	copycat	copycats	copycatted	copycatted	copycatting	n
 v	copyright	copyrights	copyrighted	copyrighted	copyrighting	n
@@ -969,7 +961,6 @@ v	crusade	crusades	crusaded	crusaded	crusading	n
 v	crush	crushes	crushed	crushed	crushing	n
 v	crust	crusts	crusted	crusted	crusting	n
 v	cry	cries	cried	cried	crying	n
-v	cub	cubs	cubed	cubed	cubing	n
 v	cuckold	cuckolds	cuckolded	cuckolded	cuckolding	n
 v	cuddle	cuddles	cuddled	cuddled	cuddling	n
 v	cue	cues	cued	cued	cuing	n
@@ -1094,7 +1085,6 @@ v	dilute	dilutes	diluted	diluted	diluting	-
 v	dim	dims	dimmed	dimmed	dimming	n
 v	diminish	diminishes	diminished	diminished	diminishing	-
 v	dimple	dimples	dimpled	dimpled	dimpling	n
-v	din	dins	dined	dined	dining	n
 v	ding	dings	dinged	dinged	dinging	n
 v	dinner	dinners	dinnered	dinnered	dinnering	n
 v	dip	dips	dipped	dipped	dipping	n
@@ -1137,7 +1127,6 @@ v	diversify	diversifies	diversified	diversified	diversifying	-
 v	divert	diverts	diverted	diverted	diverting	-
 v	divide	divides	divided	divided	dividing	n
 v	divine	divines	divined	divined	divining	n
-v	divorce	divorces	divorced	divorced	divorcing	n
 v	divulge	divulges	divulged	divulged	divulging	-
 v	divvy	divvies	divvied	divvied	divvying	n
 v	dizzy	dizzies	dizzied	dizzied	dizzying	n
@@ -1190,7 +1179,6 @@ v	drum	drums	drummed	drummed	drumming	n
 v	dry	dries	dried	dried	drying	n
 v	dub	dubs	dubbed	dubbed	dubbing	n
 v	duck	ducks	ducked	ducked	ducking	n
-v	dud	duds	duded	duded	duding	n
 v	duel	duels	dueled	dueled	dueling	n
 v	duff	duffs	duffed	duffed	duffing	n
 v	dull	dulls	dulled	dulled	dulling	n
@@ -1358,7 +1346,6 @@ v	fabricate	fabricates	fabricated	fabricated	fabricating	-
 v	face	faces	faced	faced	facing	-
 v	facilitate	facilitates	facilitated	facilitated	facilitating	-
 v	factor	factors	factored	factored	factoring	-
-v	fad	fads	faded	faded	fading	n
 v	fag	fags	fagged	fagged	fagging	n
 v	fail	fails	failed	failed	failing	-
 v	faint	faints	fainted	fainted	fainting	n
@@ -1376,7 +1363,6 @@ v	fascinate	fascinates	fascinated	fascinated	fascinating	-
 v	fashion	fashions	fashioned	fashioned	fashioning	n
 v	fast	fasts	fasted	fasted	fasting	n
 v	fasten	fastens	fastened	fastened	fastening	-
-v	fat	fats	fated	fated	fating	n
 v	father	fathers	fathered	fathered	fathering	n
 v	fathom	fathoms	fathomed	fathomed	fathoming	n
 v	fatigue	fatigues	fatigued	fatigued	fatiguing	n
@@ -1418,7 +1404,6 @@ v	finger	fingers	fingered	fingered	fingering	n
 v	fingerprint	fingerprints	fingerprinted	fingerprinted	fingerprinting	n
 v	finish	finishes	finished	finished	finishing	n
 v	fink	finks	finked	finked	finking	n
-v	fir	firs	fired	fired	firing	n
 v	firm	firms	firmed	firmed	firming	n
 v	fish	fishes	fished	fished	fishing	n
 v	fit	fits	fitted	fitted	fitting	n
@@ -1637,10 +1622,7 @@ v	green	greens	greened	greened	greening	n
 v	greet	greets	greeted	greeted	greeting	-
 v	grep	greps	grepped	grepped	grepping	-
 v	grieve	grieves	grieved	grieved	grieving	-
-v	grill	grills	grilled	grilled	grilling	n
-v	grim	grims	grimed	grimed	griming	n
 v	grin	grins	grinned	grinned	grinning	n
-v	grip	grips	griped	griped	griping	n
 v	grit	grits	gritted	gritted	gritting	n
 v	groan	groans	groaned	groaned	groaning	n
 v	groom	grooms	groomed	groomed	grooming	n
@@ -1703,9 +1685,7 @@ v	harry	harries	harried	harried	harrying	-
 v	harvest	harvests	harvested	harvested	harvesting	n
 v	hash	hashes	hashed	hashed	hashing	n
 v	hassle	hassles	hassled	hassled	hassling	n
-v	hast	hasts	hasted	hasted	hasting	-
 v	hasten	hastens	hastened	hastened	hastening	-
-v	hat	hats	hated	hated	hating	n
 v	hatch	hatches	hatched	hatched	hatching	n
 v	haul	hauls	hauled	hauled	hauling	n
 v	haunt	haunts	haunted	haunted	haunting	n
@@ -1762,7 +1742,6 @@ v	holster	holsters	holstered	holstered	holstering	n
 v	home	homes	homed	homed	homing	n
 v	homer	homers	homered	homered	homering	n
 v	homestead	homesteads	homesteaded	homesteaded	homesteading	n
-v	hon	hons	honed	honed	honing	n
 v	honey	honeys	honeyed	honeyed	honeying	n
 v	honeycomb	honeycombs	honeycombed	honeycombed	honeycombing	n
 v	honeymoon	honeymoons	honeymooned	honeymooned	honeymooning	n
@@ -1774,7 +1753,6 @@ v	hook	hooks	hooked	hooked	hooking	-
 v	hoop	hoops	hooped	hooped	hooping	n
 v	hoot	hoots	hooted	hooted	hooting	n
 v	hoover	hoovers	hoovered	hoovered	hoovering	-
-v	hop	hops	hoped	hoped	hoping	n
 v	hopscotch	hopscotches	hopscotched	hopscotched	hopscotching	n
 v	horde	hordes	horded	horded	hording	n
 v	horse	horses	horsed	horsed	horsing	-
@@ -1997,7 +1975,6 @@ v	kink	kinks	kinked	kinked	kinking	n
 v	kip	kips	kipped	kipped	kipping	n
 v	kipper	kippers	kippered	kippered	kippering	n
 v	kiss	kisses	kissed	kissed	kissing	n
-v	kit	kits	kited	kited	kiting	n
 v	kneecap	kneecaps	kneecapped	kneecapped	kneecapping	n
 v	knife	knifes	knifed	knifed	knifing	n
 v	knight	knights	knighted	knighted	knighting	n
@@ -2063,7 +2040,6 @@ v	levy	levies	levied	levied	levying	n
 v	liaise	liaises	liaised	liaised	liaising	-
 v	libel	libels	libeled	libeled	libeling	n
 v	liberate	liberates	liberated	liberated	liberating	-
-v	license	licenses	licensed	licensed	licensing	n
 v	lick	licks	licked	licked	licking	n
 v	lift	lifts	lifted	lifted	lifting	n
 v	ligature	ligatures	ligatured	ligatured	ligaturing	n
@@ -2118,13 +2094,11 @@ v	lull	lulls	lulled	lulled	lulling	n
 v	lumber	lumbers	lumbered	lumbered	lumbering	n
 v	lump	lumps	lumped	lumped	lumping	n
 v	lunch	lunches	lunched	lunched	lunching	n
-v	lung	lungs	lunged	lunged	lunging	n
 v	lurch	lurches	lurched	lurched	lurching	n
 v	lure	lures	lured	lured	luring	n
 v	lurk	lurks	lurked	lurked	lurking	-
 v	lust	lusts	lusted	lusted	lusting	n
 v	lynch	lynches	lynched	lynched	lynching	-
-v	mac	macs	maced	maced	macing	n
 v	machine	machines	machined	machined	machining	n
 v	madden	maddens	maddened	maddened	maddening	-
 v	magnify	magnifies	magnified	magnified	magnifying	-
@@ -2168,7 +2142,6 @@ v	massage	massages	massaged	massaged	massaging	n
 v	master	masters	mastered	mastered	mastering	-
 v	mastermind	masterminds	masterminded	masterminded	masterminding	n
 v	masturbate	masturbates	masturbated	masturbated	masturbating	-
-v	mat	mats	mated	mated	mating	n
 v	materialize	materializes	materialized	materialized	materializing	-
 v	matte	mattes	matted	matted	matting	n
 v	matter	matters	mattered	mattered	mattering	n
@@ -2248,7 +2221,6 @@ v	moon	moons	mooned	mooned	mooning	n
 v	moonlight	moonlights	moonlighted	moonlighted	moonlighting	n
 v	moor	moors	moored	moored	mooring	n
 v	moot	moots	mooted	mooted	mooting	-
-v	mop	mops	moped	moped	moping	n
 v	morph	morphs	morphed	morphed	morphing	-
 v	mortar	mortars	mortared	mortared	mortaring	n
 v	mortgage	mortgages	mortgaged	mortgaged	mortgaging	-
@@ -2535,7 +2507,6 @@ v	ping	pings	pinged	pinged	pinging	n
 v	pink	pinks	pinked	pinked	pinking	n
 v	pinpoint	pinpoints	pinpointed	pinpointed	pinpointing	n
 v	pioneer	pioneers	pioneered	pioneered	pioneering	n
-v	pip	pips	piped	piped	piping	n
 v	pirate	pirates	pirated	pirated	pirating	n
 v	piss	pisses	pissed	pissed	pissing	n
 v	pit	pits	pitted	pitted	pitting	n
@@ -2552,7 +2523,6 @@ v	plane	planes	planed	planed	planing	-
 v	plank	planks	planked	planked	planking	n
 v	plant	plants	planted	planted	planting	n
 v	plaster	plasters	plastered	plastered	plastering	n
-v	plat	plats	plated	plated	plating	n
 v	plateau	plateaus	plateaued	plateaued	plateauing	n
 v	platform	platforms	platformed	platformed	platforming	n
 v	platoon	platoons	platooned	platooned	platooning	n
@@ -2567,7 +2537,6 @@ v	plot	plots	plotted	plotted	plotting	n
 v	plow	plows	plowed	plowed	plowing	n
 v	pluck	plucks	plucked	plucked	plucking	n
 v	plug	plugs	plugged	plugged	plugging	-
-v	plum	plums	plumed	plumed	pluming	n
 v	plumb	plumbs	plumbed	plumbed	plumbing	n
 v	plummet	plummets	plummeted	plummeted	plummeting	n
 v	plump	plumps	plumped	plumped	plumping	n
@@ -2581,7 +2550,6 @@ v	point	points	pointed	pointed	pointing	n
 v	poise	poises	poised	poised	poising	n
 v	poison	poisons	poisoned	poisoned	poisoning	n
 v	poke	pokes	poked	poked	poking	n
-v	pol	pols	poled	poled	poling	n
 v	police	polices	policed	policed	policing	n
 v	polish	polishes	polished	polished	polishing	n
 v	polka	polkas	polkaed	polkaed	polkaing	n
@@ -2633,7 +2601,6 @@ v	preface	prefaces	prefaced	prefaced	prefacing	n
 v	prefer	prefers	preferred	preferred	preferring	-
 v	prefix	prefixes	prefixed	prefixed	prefixing	n
 v	prejudice	prejudices	prejudiced	prejudiced	prejudicing	n
-v	premier	premiers	premiered	premiered	premiering	n
 v	premise	premises	premised	premised	premising	n
 v	prep	preps	prepped	prepped	prepping	n
 v	prepare	prepares	prepared	prepared	preparing	-
@@ -2654,7 +2621,6 @@ v	prey	preys	preyed	preyed	preying	n
 v	price	prices	priced	priced	pricing	-
 v	prick	pricks	pricked	pricked	pricking	n
 v	pride	prides	prided	prided	priding	n
-v	prim	prims	primed	primed	priming	n
 v	print	prints	printed	printed	printing	n
 v	prioritize	prioritizes	prioritized	prioritized	prioritizing	-
 v	privilege	privileges	privileged	privileged	privileging	n
@@ -2692,7 +2658,6 @@ v	provoke	provokes	provoked	provoked	provoking	-
 v	prowl	prowls	prowled	prowled	prowling	n
 v	prune	prunes	pruned	pruned	pruning	n
 v	pry	pries	pried	pried	prying	n
-v	psych	psyches	psyched	psyched	psyching	n
 v	publish	publishes	published	published	publishing	-
 v	pucker	puckers	puckered	puckered	puckering	n
 v	puddle	puddles	puddled	puddled	puddling	n
@@ -2753,7 +2718,6 @@ v	radiate	radiates	radiated	radiated	radiating	-
 v	radio	radios	radioed	radioed	radioing	n
 v	raffle	raffles	raffled	raffled	raffling	n
 v	raft	rafts	rafted	rafted	rafting	n
-v	rag	rags	raged	raged	raging	n
 v	raid	raids	raided	raided	raiding	n
 v	rail	rails	railed	railed	railing	-
 v	railroad	railroads	railroaded	railroaded	railroading	n
@@ -2769,7 +2733,6 @@ v	range	ranges	ranged	ranged	ranging	-
 v	rank	ranks	ranked	ranked	ranking	n
 v	ransom	ransoms	ransomed	ransomed	ransoming	n
 v	rant	rants	ranted	ranted	ranting	n
-v	rap	raps	raped	raped	raping	n
 v	rare	rares	rared	rared	raring	n
 v	rat	rats	ratted	ratted	ratting	n
 v	ratchet	ratchets	ratcheted	ratcheted	ratcheting	n
@@ -3001,7 +2964,6 @@ v	scalp	scalps	scalped	scalped	scalping	n
 v	scam	scams	scammed	scammed	scamming	n
 v	scan	scans	scanned	scanned	scanning	n
 v	scapegoat	scapegoats	scapegoated	scapegoated	scapegoating	n
-v	scar	scars	scared	scared	scaring	n
 v	scarf	scarfs	scarfed	scarfed	scarfing	n
 v	scat	scats	scatted	scatted	scatting	n
 v	scatter	scatters	scattered	scattered	scattering	n
@@ -3024,7 +2986,6 @@ v	scout	scouts	scouted	scouted	scouting	n
 v	scrabble	scrabbles	scrabbled	scrabbled	scrabbling	n
 v	scram	scrams	scrammed	scrammed	scramming	-
 v	scramble	scrambles	scrambled	scrambled	scrambling	-
-v	scrap	scraps	scraped	scraped	scraping	n
 v	scratch	scratches	scratched	scratched	scratching	n
 v	scream	screams	screamed	screamed	screaming	n
 v	screech	screeches	screeched	screeched	screeching	n
@@ -3070,15 +3031,12 @@ v	sequence	sequences	sequenced	sequenced	sequencing	n
 v	serenade	serenades	serenaded	serenaded	serenading	n
 v	serve	serves	served	served	serving	-
 v	settle	settles	settled	settled	settling	-
-v	sever	severs	severed	severed	severing	n
 v	sew	sews	sewed	sewed	sewing	-
 v	sex	sexes	sexed	sexed	sexing	n
 v	shack	shacks	shacked	shacked	shacking	n
-v	shad	shads	shaded	shaded	shading	n
 v	shadow	shadows	shadowed	shadowed	shadowing	n
 v	shaft	shafts	shafted	shafted	shafting	n
 v	shag	shags	shagged	shagged	shagging	n
-v	sham	shams	shamed	shamed	shaming	n
 v	shampoo	shampoos	shampooed	shampooed	shampooing	n
 v	shanghai	shanghais	shanghaied	shanghaied	shanghaiing	-
 v	shape	shapes	shaped	shaped	shaping	-
@@ -3098,7 +3056,6 @@ v	shift	shifts	shifted	shifted	shifting	n
 v	shim	shims	shimmed	shimmed	shimming	n
 v	shimmer	shimmers	shimmered	shimmered	shimmering	n
 v	shimmy	shimmies	shimmied	shimmied	shimmying	n
-v	shin	shins	shined	shined	shining	n
 v	shingle	shingles	shingled	shingled	shingling	n
 v	ship	ships	shipped	shipped	shipping	-
 v	shipwreck	shipwrecks	shipwrecked	shipwrecked	shipwrecking	n
@@ -3204,7 +3161,6 @@ v	slither	slithers	slithered	slithered	slithering	n
 v	sliver	slivers	slivered	slivered	slivering	n
 v	slob	slobs	slobbed	slobbed	slobbing	n
 v	slog	slogs	slogged	slogged	slogging	n
-v	slop	slops	sloped	sloped	sloping	n
 v	slot	slots	slotted	slotted	slotting	n
 v	slouch	slouches	slouched	slouched	slouching	n
 v	slough	sloughs	sloughed	sloughed	sloughing	n
@@ -3244,7 +3200,6 @@ v	sneak	sneaks	sneaked	sneaked	sneaking	n
 v	sneer	sneers	sneered	sneered	sneering	n
 v	sneeze	sneezes	sneezed	sneezed	sneezing	n
 v	sniff	sniffs	sniffed	sniffed	sniffing	n
-v	snip	snips	sniped	sniped	sniping	n
 v	snitch	snitches	snitched	snitched	snitching	n
 v	snog	snogs	snogged	snogged	snogging	-
 v	snooker	snookers	snookered	snookered	snookering	n
@@ -3315,7 +3270,6 @@ v	spill	spills	spilled	spilled	spilling	n
 v	spindle	spindles	spindled	spindled	spindling	n
 v	spiral	spirals	spiraled	spiraled	spiraling	n
 v	spirit	spirits	spirited	spirited	spiriting	-
-v	spit	spits	spited	spited	spiting	n
 v	splash	splashes	splashed	splashed	splashing	n
 v	splat	splats	splatted	splatted	splatting	n
 v	splatter	splatters	splattered	splattered	splattering	n
@@ -3360,7 +3314,6 @@ v	stabilize	stabilizes	stabilized	stabilized	stabilizing	-
 v	stable	stables	stabled	stabled	stabling	n
 v	stack	stacks	stacked	stacked	stacking	n
 v	staff	staffs	staffed	staffed	staffing	-
-v	stag	stags	staged	staged	staging	n
 v	stagger	staggers	staggered	staggered	staggering	n
 v	stain	stains	stained	stained	staining	n
 v	stake	stakes	staked	staked	staking	n
@@ -3372,7 +3325,6 @@ v	stammer	stammers	stammered	stammered	stammering	n
 v	stamp	stamps	stamped	stamped	stamping	n
 v	stampede	stampedes	stampeded	stampeded	stampeding	n
 v	staple	staples	stapled	stapled	stapling	n
-v	star	stars	stared	stared	staring	n
 v	starch	starches	starched	starched	starching	n
 v	start	starts	started	started	starting	n
 v	startle	startles	startled	startled	startling	-
@@ -3432,7 +3384,6 @@ v	stress	stresses	stressed	stressed	stressing	n
 v	stretch	stretches	stretched	stretched	stretching	n
 v	stretcher	stretchers	stretchered	stretchered	stretchering	n
 v	string	strings	stringed	stringed	stringing	n
-v	strip	strips	striped	striped	striping	n
 v	striptease	stripteases	stripteased	stripteased	stripteasing	n
 v	stroke	strokes	stroked	stroked	stroking	n
 v	stroll	strolls	strolled	strolled	strolling	n
@@ -3477,7 +3428,6 @@ v	suffocate	suffocates	suffocated	suffocated	suffocating	-
 v	sugar	sugars	sugared	sugared	sugaring	n
 v	sugarcoat	sugarcoats	sugarcoated	sugarcoated	sugarcoating	-
 v	suggest	suggests	suggested	suggested	suggesting	-
-v	suit	suits	suited	suited	suiting	n
 v	sulfur	sulfurs	sulfured	sulfured	sulfuring	n
 v	sulk	sulks	sulked	sulked	sulking	n
 v	sully	sullies	sullied	sullied	sullying	-
@@ -3563,7 +3513,6 @@ v	tan	tans	tanned	tanned	tanning	n
 v	tangle	tangles	tangled	tangled	tangling	-
 v	tango	tangos	tangoed	tangoed	tangoing	n
 v	tank	tanks	tanked	tanked	tanking	n
-v	tap	taps	taped	taped	taping	n
 v	tar	tars	tared	tared	taring	n
 v	target	targets	targeted	targeted	targeting	n
 v	tarnish	tarnishes	tarnished	tarnished	tarnishing	n
@@ -3661,9 +3610,7 @@ v	torpedo	torpedos	torpedoed	torpedoed	torpedoing	n
 v	torque	torques	torqued	torqued	torquing	n
 v	torture	tortures	tortured	tortured	torturing	n
 v	toss	tosses	tossed	tossed	tossing	n
-v	tot	tots	toted	toted	toting	n
 v	total	totals	totaled	totaled	totaling	n
-v	touch	touches	touched	touched	touching	n
 v	tough	toughs	toughed	toughed	toughing	n
 v	toughen	toughens	toughened	toughened	toughening	-
 v	tour	tours	toured	toured	touring	n
@@ -3727,7 +3674,6 @@ v	truss	trusses	trussed	trussed	trussing	n
 v	trust	trusts	trusted	trusted	trusting	n
 v	try	tries	tried	tried	trying	n
 v	tryst	trysts	trysted	trysted	trysting	n
-v	tub	tubs	tubed	tubed	tubing	n
 v	tuck	tucks	tucked	tucked	tucking	n
 v	tucker	tuckers	tuckered	tuckered	tuckering	n
 v	tug	tugs	tugged	tugged	tugging	n
@@ -3742,7 +3688,6 @@ v	tweak	tweaks	tweaked	tweaked	tweaking	n
 v	tweet	tweets	tweeted	tweeted	tweeting	-
 v	twerk	twerks	twerked	twerked	twerking	-
 v	twig	twigs	twigged	twigged	twigging	n
-v	twin	twins	twined	twined	twining	n
 v	twinge	twinges	twinged	twinged	twinging	n
 v	twinkle	twinkles	twinkled	twinkled	twinkling	n
 v	twirl	twirls	twirled	twirled	twirling	n
@@ -3823,10 +3768,8 @@ v	vote	votes	voted	voted	voting	n
 v	vouch	vouches	vouched	vouched	vouching	-
 v	vow	vows	vowed	vowed	vowing	n
 v	voyage	voyages	voyaged	voyaged	voyaging	n
-v	wad	wads	waded	waded	wading	n
 v	waddle	waddles	waddled	waddled	waddling	n
 v	waffle	waffles	waffled	waffled	waffling	n
-v	wag	wags	waged	waged	waging	n
 v	wager	wagers	wagered	wagered	wagering	n
 v	wail	wails	wailed	wailed	wailing	n
 v	wait	waits	waited	waited	waiting	n
@@ -3890,7 +3833,6 @@ v	whirl	whirls	whirled	whirled	whirling	n
 v	whisk	whisks	whisked	whisked	whisking	n
 v	whisper	whispers	whispered	whispered	whispering	n
 v	whistle	whistles	whistled	whistled	whistling	n
-v	whit	whits	whited	whited	whiting	n
 v	whitewash	whitewashes	whitewashed	whitewashed	whitewashing	n
 v	whittle	whittles	whittled	whittled	whittling	-
 v	whiz	whizes	whizzed	whizzed	whizzing	n
@@ -3984,7 +3926,6 @@ v	display	displays	displayed	displayed	displaying	n
 v	record	records	recorded	recorded	recording	n
 v	resource	resources	resourced	resourced	resourcing	n
 v	centre	centres	centred	centred	centring	n
-v	unit	units	united	united	uniting	n
 v	discount	discounts	discounted	discounted	discounting	n
 v	increase	increases	increased	increased	increasing	n
 v	retail	retails	retailed	retailed	retailing	n
@@ -4000,7 +3941,6 @@ v	recommend	recommends	recommended	recommended	recommending	n
 v	reserve	reserves	reserved	reserved	reserving	n
 v	colour	colours	coloured	coloured	colouring	n
 v	provision	provisions	provisioned	provisioned	provisioning	n
-v	matt	matts	matted	matted	matting	n
 v	replace	replaces	replaced	replaced	replacing	n
 v	delay	delays	delayed	delayed	delaying	n
 v	catalogue	catalogues	catalogued	catalogued	cataloguing	n
@@ -4009,13 +3949,11 @@ v	contest	contests	contested	contested	contesting	n
 v	reverse	reverses	reversed	reversed	reversing	n
 v	unsubscribe	unsubscribes	unsubscribed	unsubscribed	unsubscribing	n
 v	grey	greys	greyed	greyed	greying	n
-v	desire	desires	desired	desired	desiring	n
 v	console	consoles	consoled	consoled	consoling	n
 v	skill	skills	skilled	skilled	skilling	n
 v	configure	configures	configured	configured	configuring	n
 v	decrease	decreases	decreased	decreased	decreasing	n
 v	refund	refunds	refunded	refunded	refunding	n
-v	disorder	disorders	disordered	disordered	disordering	n
 v	recall	recalls	recalled	recalled	recalling	n
 v	refine	refines	refined	refined	refining	n
 v	licence	licences	licenced	licenced	licencing	n
@@ -4025,7 +3963,6 @@ v	discharge	discharges	discharged	discharged	discharging	n
 v	restore	restores	restored	restored	restoring	n
 v	redeem	redeems	redeemed	redeemed	redeeming	n
 v	depend	depends	depended	depended	depending	-
-v	recover	recovers	recovered	recovered	recovering	n
 v	relay	relays	relayed	relayed	relaying	n
 v	reload	reloads	reloaded	reloaded	reloading	n
 v	protest	protests	protested	protested	protesting	n
@@ -4050,7 +3987,6 @@ v	favour	favours	favoured	favoured	favouring	n
 v	reproduce	reproduces	reproduced	reproduced	reproducing	n
 v	depart	departs	departed	departed	departing	n
 v	honour	honours	honoured	honoured	honouring	n
-v	debit	debits	debited	debited	debiting	n
 v	restart	restarts	restarted	restarted	restarting	n
 v	carrie	carries	carried	carried	carrying	n
 v	discourse	discourses	discoursed	discoursed	discoursing	n
@@ -4063,7 +3999,6 @@ v	rename	renames	renamed	renamed	renaming	n
 v	recognise	recognises	recognised	recognised	recognising	n
 v	inspire	inspires	inspired	inspired	inspiring	n
 v	disappear	disappears	disappeared	disappeared	disappearing	n
-v	retire	retires	retired	retired	retiring	n
 v	revise	revises	revised	revised	revising	n
 v	realise	realises	realised	realised	realising	n
 v	redirect	redirects	redirected	redirected	redirecting	n
@@ -4104,17 +4039,13 @@ v	crosse	crosses	crossed	crossed	crossing	n
 v	recharge	recharges	recharged	recharged	recharging	n
 v	resign	resigns	resigned	resigned	resigning	n
 v	relocate	relocates	relocated	relocated	relocating	n
-v	uncover	uncovers	uncovered	uncovered	uncovering	n
 v	conserve	conserves	conserved	conserved	conserving	n
 v	confuse	confuses	confused	confused	confusing	n
-v	devote	devotes	devoted	devoted	devoting	n
 v	indent	indents	indented	indented	indenting	n
 v	decode	decodes	decoded	decoded	decoding	n
 v	minimise	minimises	minimised	minimised	minimising	n
 v	contend	contends	contended	contended	contending	n
 v	mould	moulds	moulded	moulded	moulding	n
-v	reconsider	reconsiders	reconsidered	reconsidered	reconsidering	n
-v	devise	devises	devised	devised	devising	n
 v	reclaim	reclaims	reclaimed	reclaimed	reclaiming	n
 v	converge	converges	converged	converged	converging	n
 v	discontinue	discontinues	discontinued	discontinued	discontinuing	n
@@ -4122,7 +4053,6 @@ v	blanche	blanches	blanched	blanched	blanching	n
 v	specialise	specialises	specialised	specialised	specialising	n
 v	procure	procures	procured	procured	procuring	n
 v	relapse	relapses	relapsed	relapsed	relapsing	n
-v	revisit	revisits	revisited	revisited	revisiting	n
 v	scribe	scribes	scribed	scribed	scribing	n
 v	unfold	unfolds	unfolded	unfolded	unfolding	n
 v	redefine	redefines	redefined	redefined	redefining	n
@@ -4147,7 +4077,6 @@ v	unpack	unpacks	unpacked	unpacked	unpacking	n
 v	unveil	unveils	unveiled	unveiled	unveiling	n
 v	concede	concedes	conceded	conceded	conceding	n
 v	recoil	recoils	recoiled	recoiled	recoiling	n
-v	decipher	deciphers	deciphered	deciphered	deciphering	n
 v	disapprove	disapproves	disapproved	disapproved	disapproving	n
 v	bode	bodes	boded	boded	boding	n
 v	prolong	prolongs	prolonged	prolonged	prolonging	n
@@ -4164,7 +4093,6 @@ v	disrespect	disrespects	disrespected	disrespected	disrespecting	n
 v	confine	confines	confined	confined	confining	n
 v	reiterate	reiterates	reiterated	reiterated	reiterating	n
 v	reunite	reunites	reunited	reunited	reuniting	n
-v	discredit	discredits	discredited	discredited	discrediting	n
 v	reinstate	reinstates	reinstated	reinstated	reinstating	n
 v	repose	reposes	reposed	reposed	reposing	n
 v	relive	relives	relived	relived	reliving	n
@@ -4181,7 +4109,6 @@ v	chaperone	chaperones	chaperoned	chaperoned	chaperoning	n
 v	disqualify	disqualifies	disqualified	disqualified	disqualifying	n
 v	decompose	decomposes	decomposed	decomposed	decomposing	n
 v	criticise	criticises	criticised	criticised	criticising	n
-v	rediscover	rediscovers	rediscovered	rediscovered	rediscovering	n
 v	loathe	loathes	loathed	loathed	loathing	n
 v	rejoin	rejoins	rejoined	rejoined	rejoining	n
 v	reschedule	reschedules	rescheduled	rescheduled	rescheduling	n
@@ -4202,7 +4129,6 @@ v	disinfect	disinfects	disinfected	disinfected	disinfecting	n
 v	reconvene	reconvenes	reconvened	reconvened	reconvening	n
 v	rekindle	rekindles	rekindled	rekindled	rekindling	n
 v	disengage	disengages	disengaged	disengaged	disengaging	n
-v	sweeten	sweetens	sweetened	sweetened	sweetening	n
 v	disintegrate	disintegrates	disintegrated	disintegrated	disintegrating	n
 v	disband	disbands	disbanded	disbanded	disbanding	n
 v	reassemble	reassembles	reassembled	reassembled	reassembling	n

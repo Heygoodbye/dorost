@@ -11,6 +11,10 @@ namespace Dorost;
 /// <summary>The whole trip (copy, correct, paste, undo, clipboard) in a window of our own. Stops at once if another window comes to the front.</summary>
 internal static class SelfTest
 {
+    [System.Runtime.InteropServices.DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr window, IntPtr process);
+    [System.Runtime.InteropServices.DllImport("user32.dll")] private static extern bool AttachThreadInput(uint from, uint to, bool attach);
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")] private static extern uint GetCurrentThreadId();
+
     public static async Task<int> Run(string report)
     {
         var log = new List<string>(); int bad = 0;
@@ -32,7 +36,13 @@ internal static class SelfTest
         var w = new Window { Title = "Dorost self test", Width = 620, Height = 260, Content = box, Topmost = true, WindowStartupLocation = WindowStartupLocation.CenterScreen };
         w.Show(); w.Activate(); box.Focus(); await Task.Delay(400);
         IntPtr me = new WindowInteropHelper(w).Handle;
-        if (Native.GetForegroundWindow() != me) Native.SetForegroundWindow(me);
+        if (Native.GetForegroundWindow() is var front && front != me)
+        {
+            // Windows only lets the thread that has the input hand it over
+            uint other = GetWindowThreadProcessId(front, IntPtr.Zero), mine = GetCurrentThreadId();
+            bool joined = AttachThreadInput(mine, other, true); Native.SetForegroundWindow(me); if (joined) AttachThreadInput(mine, other, false);
+            w.Activate(); box.Focus();
+        }
         await Task.Delay(200);
         async Task<bool> Go(string text, Action select) { if (Native.GetForegroundWindow() != me) { log.Add("SKIP the test window is not in front"); bad++; return false; } box.Text = text; select(); await Task.Delay(60); await c.Fix(); await Task.Delay(120); return true; }
         var saved = Native.Backup(me);
@@ -52,6 +62,7 @@ internal static class SelfTest
             await (Task)back.Invoke(c, new object?[] { c.Recent[0].Fixes[1] })!; await Task.Delay(150);
             Check("take one back", box.Text, "The frobnix recieved it"); Check("and remember it", $"{settings.Words.Contains("recieved")}", "True");
             await Go("All good here.", () => box.CaretIndex = box.Text.Length); Check("correct text stays", box.Text, "All good here."); Check("nothing left selected", $"{box.SelectionLength} {box.CaretIndex}", "0 14");
+            await Go("abc\nhello", () => box.CaretIndex = 4); Check("caret stays at the start of a line", $"{box.SelectionLength} {box.CaretIndex}", "0 4");
             await Go("", () => { }); Check("empty box", box.Text, "");
             Check("clipboard at the end", Native.GetText(me) ?? "", "my clipboard");
         }

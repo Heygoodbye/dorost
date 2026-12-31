@@ -25,6 +25,7 @@ for x in irr.split('|'):
     out.append(('v', b, 'has' if b == 'have' else s_(b), p, pp, g, 'n' if noun(b) else '-'))
 for w, f in fl.items():
     if w in ('friend', 'people') or w in verbs or w in AUX or len(w) < 3 or not common(w): continue
+    if 'D' in f and 'G' in f and w + 'e' in fl and common(w + 'e') and w not in ('breath', 'cloth'): continue   # cared, caring belong to care, not car
     if 'D' in f and 'G' in f: ed, g = (w + 'd' if w[-1] == 'e' else w[:-1] + 'ied' if w[-1] == 'y' and w[-2] not in V else w + 'ed'), ing(w)
     elif dbl(w) and w + w[-1] + 'ed' in fl and w + w[-1] + 'ing' in fl: ed, g = w + w[-1] + 'ed', w + w[-1] + 'ing'
     else: continue
@@ -32,7 +33,7 @@ for w, f in fl.items():
 # stems the dictionary only reaches through a prefix (depend, from pend): accept when every form is an attested word
 known = {x[1] for x in out if x[0] == 'v'}; added = []
 for w in web:
-    if len(w) < 4 or w in known or w in verbs or w in AUX or w in fl and 'M' in fl[w] or not common(w) or w.endswith(('ed', 'ing', 's')): continue
+    if len(w) < 4 or w in known or w in verbs or w in AUX or w in fl and 'M' in fl[w] or not common(w) or w.endswith(('ed', 'ing', 's')) or dbl(w) or w + 'e' in web: continue   # car is not the verb of cared
     e, g = (w + 'd' if w[-1] == 'e' else w[:-1] + 'ied' if w[-1] == 'y' and w[-2] not in V else w + 'ed'), ing(w)
     if e in web and g in web and s_(w) in web and w not in ('friend', 'brother'): out.append(('v', w, s_(w), e, e, g, '-' if w in ('depend', 'happen', 'agree', 'allow') else 'n')); added.append(w)
 print('added', len(added), added[:60])

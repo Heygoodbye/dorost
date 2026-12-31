@@ -34,6 +34,14 @@ if (mode == "cases") {
     }
     Console.WriteLine($"cases {n}, problems {bad}, dictionary load {load} ms"); return bad == 0 ? 0 : 1;
 }
+if (mode == "same") {   // correct sentences: nothing may change
+    int bad = 0, n = 0; foreach (var l in File.ReadLines(args[1])) { if (l.Length == 0) continue; n++; var g = e.Correct(l).After; if (g != l) { bad++; Console.WriteLine($"CHANGED  {l}\n     got  {g}"); } }
+    // options are independent, and private-use characters survive
+    var only = new Engine(words, new Finglish(typeof(Program).Assembly.GetManifestResourceStream("finglish.tsv")!), new Options { Spelling = false });
+    if (only.Correct("He go home with teh dog.").After != "He goes home with teh dog.") { bad++; Console.WriteLine("FAIL  grammar without spelling: " + only.Correct("He go home with teh dog.").After); }
+    if (e.Correct("\uE001 see https://a.com teh \uE000").After != "\uE001 see https://a.com the \uE000") { bad++; Console.WriteLine("FAIL  private-use characters"); }
+    Console.WriteLine($"same {n}, problems {bad}"); return bad == 0 ? 0 : 1;
+}
 if (mode == "spell") {   // norvig format: right: wrong wrong
     int ok = 0, n = 0; var miss = new StringBuilder(); var o = new Options { Capitals = false }; var en = new English(words, o);
     foreach (var l in File.ReadLines(args[1])) { var p = l.Split(": "); foreach (var w in p[1].Split(' ', StringSplitOptions.RemoveEmptyEntries)) { n++; var g = en.Fix(w); if (g.Equals(p[0], StringComparison.OrdinalIgnoreCase)) ok++; else miss.Append($"{w}>{g}({p[0]}) "); } }

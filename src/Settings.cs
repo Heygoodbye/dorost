@@ -22,11 +22,22 @@ public sealed class Settings : Options
         try
         {
             var s = JsonSerializer.Deserialize<Settings>(File.ReadAllText(Name)) ?? new Settings();
-            s.Words = new(s.Words, StringComparer.OrdinalIgnoreCase);
+            s.Words = new(s.Words ?? new(), StringComparer.OrdinalIgnoreCase);
+            if (s.Key <= 0) (s.Key, s.Mods) = (Shortcut.Default.Key, 0);
             return s;
         }
-        catch { return new Settings(); }
+        catch (Exception e) when (e is FileNotFoundException or DirectoryNotFoundException) { return new Settings(); }
+        catch (Exception e)
+        {
+            // unreadable: keep a copy instead of silently writing over it
+            Log(e); try { File.Copy(Name, Name + ".bad", true); } catch { }
+            return new Settings { Welcomed = true };
+        }
     }
+
+    /// <summary>The engine may be reading the set on another thread, so it is replaced and never changed.</summary>
+    public void Learn(string word) => Words = new(Words, StringComparer.OrdinalIgnoreCase) { word };
+    public void Forget(string word) { var w = new System.Collections.Generic.HashSet<string>(Words, StringComparer.OrdinalIgnoreCase); w.Remove(word); Words = w; }
 
     public void Save()
     {
