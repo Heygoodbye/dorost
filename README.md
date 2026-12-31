@@ -33,14 +33,20 @@
 - گرامر با قاعده کار می‌کنه: غلط‌های رایج رو می‌گیره، ولی جمله‌های خیلی پیچیده و لحن نوشته رو نه.
 
 ## نصب
-ویندوز ۱۰ یا ۱۱ و [‎.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) لازمه.
+1. [فایل zip رو از Releases بگیر](https://github.com/Heygoodbye/dorost/releases/latest) و از حالت فشرده دربیار.
+2. روی `install.cmd` دوبار کلیک کن. برای کاربر فعلی نصب می‌شه و با ویندوز بالا میاد.
+
+ویندوز ۱۰ یا ۱۱ (۶۴ بیتی) و [‎.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) لازمه. برنامه امضای دیجیتال نداره، پس ممکنه ویندوز بار اول هشدار بده.
+
+## ساخت از روی کد
+‏‎.NET 8 SDK لازمه.
 ```powershell
 git clone https://github.com/Heygoodbye/dorost
 cd dorost
 dotnet publish src -c Release -o app
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
-برای کاربر فعلی نصب می‌شه و با ویندوز بالا میاد. حذف: همون دستور آخر با `-Uninstall`.
+حذف: همون دستور آخر با `-Uninstall`.
 
 ## تست
 ```powershell
